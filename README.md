@@ -25,7 +25,7 @@ Every project separates what is **measured** (official timing through [FastF1](h
 
 | Project | What it does | Download |
 |---|---|---|
-| [**Le Muret**](https://github.com/Skypold/le-muret-releases) | Formerly Pit Wall Télémétrie. Telemetry app for Assetto Corsa EVO, F1 25 and Forza Horizon 6, plus a race strategy pit wall for F1 Manager 2024: lap recording, corner-by-corner analysis, voice coach, setup tracking. | [LeMuret.exe](https://github.com/Skypold/le-muret-releases/releases/latest) |
+| [**Le Muret**](https://github.com/Skypold/le-muret-releases) | Formerly Pit Wall Télémétrie. Telemetry app for Assetto Corsa EVO, F1 25 and Forza Horizon 6, plus a race strategy pit wall for F1 Manager 2024: session debrief with goals set for your level, corner-by-corner analysis, voice coach, setup sharing. In French and English. | [LeMuret.exe](https://github.com/Skypold/le-muret-releases/releases/latest) |
 
 ## Tools
 
